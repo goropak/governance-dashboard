@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T17:43:36.706665+00:00",
+  "updated": "2026-12-01T08:04:22.480099+00:00",
   "items": [
     {
       "id": "e5f8a9c7",
@@ -50,6 +50,32 @@
       "desc": "<!-- twitter -->\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<p class=\"abbel-fig abbel-fig--wide abbel-fig--tight\">\n<img alt=\"ABBEL overview\" src=\"https://bair.berkeley.edu/static/blog/abbel/ABBEL%20main%20figure.png\" />\n<i class=",
       "desc_ko": "",
       "thumb": "https://bair.berkeley.edu/static/blog/abbel/cover.png",
+      "tags": [],
+      "type": "news"
+    },
+    {
+      "id": "192e9736",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "title_ko": "",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "source": "Hugging Face",
+      "date": "Mon, 30 Nov 2026 22:15:02 GMT",
+      "desc": "",
+      "desc_ko": "",
+      "thumb": "https://cdn-uploads.huggingface.co/production/uploads/62543749b777cd32720675c2/SnilgYSOf23n9dCGV1AqM.png",
+      "tags": [],
+      "type": "news"
+    },
+    {
+      "id": "da7d7209",
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "title_ko": "",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "source": "MIT Tech Review",
+      "date": "Mon, 30 Nov 2026 18:19:07 +0000",
+      "desc": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Ti",
+      "desc_ko": "",
+      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/11/math-wn2.jpg?resize=1200,600",
       "tags": [],
       "type": "news"
     },
@@ -219,32 +245,6 @@
       "desc": "Follow reconstruction training into parallel predictions, successive commitments, and the work behind faster generation.",
       "desc_ko": "",
       "thumb": "https://substackcdn.com/image/fetch/$s_!APiD!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F913e0adf-4289-409a-9d35-5fc71d5e88ab_1536x1024.png",
-      "tags": [],
-      "type": "news"
-    },
-    {
-      "id": "bb3f88b0",
-      "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-      "title_ko": "",
-      "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
-      "source": "MIT Tech Review",
-      "date": "Fri, 27 Nov 2026 13:00:00 +0000",
-      "desc": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Our 2027 Innovators Under 35 competition is now op",
-      "desc_ko": "",
-      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/11/IU35-2027-SA.jpg?resize=1200,600",
-      "tags": [],
-      "type": "news"
-    },
-    {
-      "id": "0f9e4500",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "title_ko": "",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "source": "Hugging Face",
-      "date": "Fri, 27 Nov 2026 00:00:00 GMT",
-      "desc": "",
-      "desc_ko": "",
-      "thumb": "https://huggingface.co/blog/assets/video-trainium3/thumbnail.jpg",
       "tags": [],
       "type": "news"
     },
