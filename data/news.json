@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T14:05:08.703586+00:00",
+  "updated": "2026-12-04T09:22:56.288366+00:00",
   "items": [
     {
       "id": "e5f8a9c7",
@@ -28,19 +28,6 @@
       "type": "news"
     },
     {
-      "id": "4e9c7b8f",
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "title_ko": "",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "source": "Hugging Face",
-      "date": "Wed, 02 Dec 2026 15:59:23 GMT",
-      "desc": "",
-      "desc_ko": "",
-      "thumb": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Tb7Gm0zs0ibw3PsL9fTyU.png",
-      "tags": [],
-      "type": "news"
-    },
-    {
       "id": "de3271ef",
       "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
       "title_ko": "",
@@ -63,19 +50,6 @@
       "desc": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggl",
       "desc_ko": "",
       "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/11/AP26289708196110.jpg?resize=1200,600",
-      "tags": [],
-      "type": "news"
-    },
-    {
-      "id": "26298168",
-      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-      "title_ko": "",
-      "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
-      "source": "MIT Tech Review",
-      "date": "Wed, 02 Dec 2026 10:00:00 +0000",
-      "desc": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor ",
-      "desc_ko": "",
-      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2024/01/MIT-TR-Roundtables_12.7-Thumbnail-With-border-2.png?resize=1200,600",
       "tags": [],
       "type": "news"
     },
@@ -119,28 +93,41 @@
       "type": "news"
     },
     {
-      "id": "dbc3a091",
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "id": "d88b6940",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
       "title_ko": "",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
       "source": "Hugging Face",
-      "date": "Tue, 01 Dec 2026 15:50:26 GMT",
+      "date": "Thu, 03 Dec 2026 15:55:32 GMT",
       "desc": "",
       "desc_ko": "",
-      "thumb": "https://cdn-uploads.huggingface.co/production/uploads/648aad9d4b0743d63f8b4c7f/OFJ9xeeZWJLjyj_G7Gh2e.png",
+      "thumb": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
       "tags": [],
       "type": "news"
     },
     {
-      "id": "3a73377a",
-      "title": "Building the next cognitive network",
+      "id": "6808058c",
+      "title": "Rethinking governance for AI at scale",
       "title_ko": "",
-      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
       "source": "MIT Tech Review",
-      "date": "Tue, 01 Dec 2026 15:00:00 +0000",
-      "desc": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, ",
+      "date": "Thu, 03 Dec 2026 14:00:00 +0000",
+      "desc": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signa",
       "desc_ko": "",
-      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2261705846.jpg?resize=1200,600",
+      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-Social-Card-2026-1.png?resize=1200,600",
+      "tags": [],
+      "type": "news"
+    },
+    {
+      "id": "0c9985ce",
+      "title": "Building for two complementary modes of AI work",
+      "title_ko": "",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "source": "MIT Tech Review",
+      "date": "Thu, 03 Dec 2026 14:00:00 +0000",
+      "desc": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer",
+      "desc_ko": "",
+      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2242086687.jpg?resize=1200,600",
       "tags": [],
       "type": "news"
     },
@@ -258,6 +245,19 @@
       "desc": "Follow document edits through indexing, version publication, permissions, and cached answers.",
       "desc_ko": "",
       "thumb": "https://substackcdn.com/image/fetch/$s_!XdpS!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9746715b-270f-4ec0-a2b8-7132a9ebf333_1536x1024.png",
+      "tags": [],
+      "type": "news"
+    },
+    {
+      "id": "b41f08f4",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "title_ko": "",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face",
+      "date": "Fri, 04 Dec 2026 00:00:00 GMT",
+      "desc": "",
+      "desc_ko": "",
+      "thumb": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
       "tags": [],
       "type": "news"
     }
