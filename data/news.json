@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T09:22:56.288366+00:00",
+  "updated": "2026-12-04T20:03:18.331925+00:00",
   "items": [
     {
       "id": "e5f8a9c7",
@@ -11,19 +11,6 @@
       "desc": "<!-- twitter -->\n\n\n\n\n\n\n\n\n\n\n\n\n<p class=\"center\">\n<img alt=\"Kernel knowledge transfer from CUDA to MLX\" src=\"https://bair.berkeley.edu/static/blog/cuda-to-mlx-k-search/cover.svg\" /><br />\n</p>\n\n<p class",
       "desc_ko": "",
       "thumb": "https://bair.berkeley.edu/static/blog/cuda-to-mlx-k-search/cover.png",
-      "tags": [],
-      "type": "news"
-    },
-    {
-      "id": "13791c10",
-      "title": "How renewables can work together for cheaper power",
-      "title_ko": "",
-      "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
-      "source": "MIT Tech Review",
-      "date": "Wed, 02 Dec 2026 17:01:00 +0000",
-      "desc": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Fam",
-      "desc_ko": "",
-      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2248716402.jpg?resize=1200,600",
       "tags": [],
       "type": "news"
     },
@@ -41,19 +28,6 @@
       "type": "news"
     },
     {
-      "id": "bb2bba43",
-      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
-      "title_ko": "",
-      "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
-      "source": "MIT Tech Review",
-      "date": "Wed, 02 Dec 2026 13:10:00 +0000",
-      "desc": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggl",
-      "desc_ko": "",
-      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/11/AP26289708196110.jpg?resize=1200,600",
-      "tags": [],
-      "type": "news"
-    },
-    {
       "id": "b677aee8",
       "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
       "title_ko": "",
@@ -63,19 +37,6 @@
       "desc": "<!-- twitter -->\n\n\n\n\n\n\n\n\n\n\n\n\n<p style=\"text-align: center;\">\n<i>We took 48 published CS papers, deleted each one's key contribution from its own repository, and asked frontier agents to write it back ",
       "desc_ko": "",
       "thumb": "https://bair.berkeley.edu/static/blog/fcs2/fcs2-card.png",
-      "tags": [],
-      "type": "news"
-    },
-    {
-      "id": "1d81f83e",
-      "title": "Voice Code Bench joins the Open ASR Leaderboard",
-      "title_ko": "",
-      "url": "https://huggingface.co/blog/voice-code-bench",
-      "source": "Hugging Face",
-      "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "desc": "",
-      "desc_ko": "",
-      "thumb": "https://huggingface.co/blog/assets/voice-code-bench/thumbnail.png",
       "tags": [],
       "type": "news"
     },
@@ -132,19 +93,6 @@
       "type": "news"
     },
     {
-      "id": "8335df6a",
-      "title": "The Download: A renewables power couple and encryption alarm bells",
-      "title_ko": "",
-      "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
-      "source": "MIT Tech Review",
-      "date": "Thu, 03 Dec 2026 13:10:00 +0000",
-      "desc": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How renewables can work together for cheaper power",
-      "desc_ko": "",
-      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2248716402.jpg?resize=1200,600",
-      "tags": [],
-      "type": "news"
-    },
-    {
       "id": "0ac63e0a",
       "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
       "title_ko": "",
@@ -197,19 +145,6 @@
       "type": "news"
     },
     {
-      "id": "34415778",
-      "title": "How PPO, RLOO, and GRPO Train LLMs",
-      "title_ko": "",
-      "url": "https://newsletter.theaiedge.io/p/how-ppo-rloo-and-grpo-train-llms",
-      "source": "The AI Edge",
-      "date": "Mon, 16 Nov 2026 16:02:57 GMT",
-      "desc": "Follow rewards through prefix predictions, response groups, and clipped updates to understand what each method changes.",
-      "desc_ko": "",
-      "thumb": "https://substackcdn.com/image/fetch/$s_!jbej!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F91facf62-6685-4710-8824-17b105268d24_1536x1024.png",
-      "tags": [],
-      "type": "news"
-    },
-    {
       "id": "1e178a6e",
       "title": "BAIR at CoRL 2026",
       "title_ko": "",
@@ -245,6 +180,71 @@
       "desc": "Follow document edits through indexing, version publication, permissions, and cached answers.",
       "desc_ko": "",
       "thumb": "https://substackcdn.com/image/fetch/$s_!XdpS!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9746715b-270f-4ec0-a2b8-7132a9ebf333_1536x1024.png",
+      "tags": [],
+      "type": "news"
+    },
+    {
+      "id": "6d3df1b5",
+      "title": "How AI Agents Search Huge Tool Catalogs",
+      "title_ko": "",
+      "url": "https://newsletter.theaiedge.io/p/how-ai-agents-find-and-load-the-right-tools",
+      "source": "The AI Edge",
+      "date": "Fri, 04 Dec 2026 16:00:35 GMT",
+      "desc": "Follow one incident through eager schemas, a compact directory, and hidden-catalog search, then account for the entire task.",
+      "desc_ko": "",
+      "thumb": "https://substackcdn.com/image/fetch/$s_!t1Kl!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0d675003-06bd-4500-a32d-726f9e5e904e_1536x1024.png",
+      "tags": [],
+      "type": "news"
+    },
+    {
+      "id": "aab69817",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "title_ko": "",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "Hugging Face",
+      "date": "Fri, 04 Dec 2026 15:30:06 GMT",
+      "desc": "",
+      "desc_ko": "",
+      "thumb": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
+      "tags": [],
+      "type": "news"
+    },
+    {
+      "id": "5bd2716a",
+      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+      "title_ko": "",
+      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "source": "MIT Tech Review",
+      "date": "Fri, 04 Dec 2026 13:10:00 +0000",
+      "desc": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest",
+      "desc_ko": "",
+      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/Redwires-SabreSat.jpg?resize=1200,600",
+      "tags": [],
+      "type": "news"
+    },
+    {
+      "id": "f4c0202f",
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "title_ko": "",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "source": "MIT Tech Review",
+      "date": "Fri, 04 Dec 2026 10:00:00 +0000",
+      "desc": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab ",
+      "desc_ko": "",
+      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg?resize=1200,600",
+      "tags": [],
+      "type": "news"
+    },
+    {
+      "id": "bce34ad7",
+      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+      "title_ko": "",
+      "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+      "source": "MIT Tech Review",
+      "date": "Fri, 04 Dec 2026 10:00:00 +0000",
+      "desc": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remai",
+      "desc_ko": "",
+      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/Redwires-SabreSat.jpg?resize=1200,600",
       "tags": [],
       "type": "news"
     },
