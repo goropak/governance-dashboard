@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T04:46:44.655749+00:00",
+  "updated": "2026-12-06T14:51:37.003917+00:00",
   "items": [
     {
       "id": "de3271ef",
@@ -106,32 +106,6 @@
       "type": "news"
     },
     {
-      "id": "675e9c4f",
-      "title": "How DSPy Searches for Better Prompts",
-      "title_ko": "",
-      "url": "https://newsletter.theaiedge.io/p/how-dspy-searches-for-better-prompts",
-      "source": "The AI Edge",
-      "date": "Mon, 30 Nov 2026 16:02:34 GMT",
-      "desc": "Follow one two-module program through demonstration search, joint configuration search, and reflective evolution.",
-      "desc_ko": "",
-      "thumb": "https://substackcdn.com/image/fetch/$s_!lpoo!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3af059f-03ec-4eac-a50c-f6779443144e_1536x1024.png",
-      "tags": [],
-      "type": "news"
-    },
-    {
-      "id": "175da60e",
-      "title": "How LLMs Encode Token Position",
-      "title_ko": "",
-      "url": "https://newsletter.theaiedge.io/p/how-llms-encode-token-position",
-      "source": "The AI Edge",
-      "date": "Mon, 23 Nov 2026 16:02:52 GMT",
-      "desc": "Follow learned vectors, sinusoids, RoPE, and ALiBi from token indices to attention scores.",
-      "desc_ko": "",
-      "thumb": "https://substackcdn.com/image/fetch/$s_!Z2q0!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F85586e3a-c39d-453c-a7d4-d726cbe38b1d_1536x1024.png",
-      "tags": [],
-      "type": "news"
-    },
-    {
       "id": "2202cfbb",
       "title": "BAIR at CoRL 2026",
       "title_ko": "",
@@ -141,45 +115,6 @@
       "desc": "<!-- twitter -->\n\n\n\n\n<!-- PRODUCTION: <meta name=\"twitter:image\" content=\"https://bair.berkeley.edu/static/blog/bair-at-corl-2026/cover.jpg\"> -->\n\n\n\n\n\n\n\n\n<p style=\"text-align: center;\"><img alt=\"The C",
       "desc_ko": "",
       "thumb": "https://bair.berkeley.edu/static/blog/bair-at-corl-2026/cover.jpg",
-      "tags": [],
-      "type": "news"
-    },
-    {
-      "id": "7846b739",
-      "title": "How Masked Diffusion LLMs Generate Text",
-      "title_ko": "",
-      "url": "https://newsletter.theaiedge.io/p/how-masked-diffusion-llms-generate-text",
-      "source": "The AI Edge",
-      "date": "Fri, 27 Nov 2026 16:02:40 GMT",
-      "desc": "Follow reconstruction training into parallel predictions, successive commitments, and the work behind faster generation.",
-      "desc_ko": "",
-      "thumb": "https://substackcdn.com/image/fetch/$s_!APiD!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F913e0adf-4289-409a-9d35-5fc71d5e88ab_1536x1024.png",
-      "tags": [],
-      "type": "news"
-    },
-    {
-      "id": "386be96f",
-      "title": "How RAG Stays in Sync with Its Sources",
-      "title_ko": "",
-      "url": "https://newsletter.theaiedge.io/p/how-rag-stays-in-sync-with-its-sources",
-      "source": "The AI Edge",
-      "date": "Fri, 20 Nov 2026 16:02:23 GMT",
-      "desc": "Follow document edits through indexing, version publication, permissions, and cached answers.",
-      "desc_ko": "",
-      "thumb": "https://substackcdn.com/image/fetch/$s_!XdpS!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9746715b-270f-4ec0-a2b8-7132a9ebf333_1536x1024.png",
-      "tags": [],
-      "type": "news"
-    },
-    {
-      "id": "6d3df1b5",
-      "title": "How AI Agents Search Huge Tool Catalogs",
-      "title_ko": "",
-      "url": "https://newsletter.theaiedge.io/p/how-ai-agents-find-and-load-the-right-tools",
-      "source": "The AI Edge",
-      "date": "Fri, 04 Dec 2026 16:00:35 GMT",
-      "desc": "Follow one incident through eager schemas, a compact directory, and hidden-catalog search, then account for the entire task.",
-      "desc_ko": "",
-      "thumb": "https://substackcdn.com/image/fetch/$s_!t1Kl!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0d675003-06bd-4500-a32d-726f9e5e904e_1536x1024.png",
       "tags": [],
       "type": "news"
     },
