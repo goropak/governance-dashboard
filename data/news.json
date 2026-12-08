@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T05:53:31.446156+00:00",
+  "updated": "2026-12-08T17:24:47.207102+00:00",
   "items": [
     {
       "id": "919da8b0",
@@ -15,6 +15,58 @@
       "type": "news"
     },
     {
+      "id": "cd2ee66c",
+      "title": "Energy Systems for the Future",
+      "title_ko": "",
+      "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
+      "source": "MIT Tech Review",
+      "date": "Tue, 08 Dec 2026 15:54:39 +0000",
+      "desc": "",
+      "desc_ko": "",
+      "thumb": "",
+      "tags": [],
+      "type": "news"
+    },
+    {
+      "id": "c0c873bd",
+      "title": "The Download: The retro tech revival and AI’s communication problem",
+      "title_ko": "",
+      "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+      "source": "MIT Tech Review",
+      "date": "Tue, 08 Dec 2026 13:10:00 +0000",
+      "desc": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Why nostalgia and retro tech went mainstream this ",
+      "desc_ko": "",
+      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/nostalgia-R1.png?resize=1200,600",
+      "tags": [],
+      "type": "news"
+    },
+    {
+      "id": "a8521b89",
+      "title": "Why nostalgia and retro tech went mainstream this year",
+      "title_ko": "",
+      "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+      "source": "MIT Tech Review",
+      "date": "Tue, 08 Dec 2026 09:40:15 +0000",
+      "desc": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTu",
+      "desc_ko": "",
+      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/nostalgia-R1.png?resize=1200,600",
+      "tags": [],
+      "type": "news"
+    },
+    {
+      "id": "9a0752ca",
+      "title": "Post-quantum SSH on the Hub",
+      "title_ko": "",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "source": "Hugging Face",
+      "date": "Tue, 08 Dec 2026 00:00:00 GMT",
+      "desc": "",
+      "desc_ko": "",
+      "thumb": "https://huggingface.co/blog/assets/ssh-post-quantum/thumbnail.png",
+      "tags": [],
+      "type": "news"
+    },
+    {
       "id": "d88b6940",
       "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
       "title_ko": "",
@@ -24,19 +76,6 @@
       "desc": "",
       "desc_ko": "",
       "thumb": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
-      "tags": [],
-      "type": "news"
-    },
-    {
-      "id": "0ac63e0a",
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "title_ko": "",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "source": "Hugging Face",
-      "date": "Thu, 03 Dec 2026 05:01:31 GMT",
-      "desc": "",
-      "desc_ko": "",
-      "thumb": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif",
       "tags": [],
       "type": "news"
     },
@@ -106,19 +145,6 @@
       "type": "news"
     },
     {
-      "id": "df339cd0",
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "title_ko": "",
-      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "source": "MIT Tech Review",
-      "date": "Mon, 07 Dec 2026 11:21:08 +0000",
-      "desc": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arm",
-      "desc_ko": "",
-      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/perplexity-threshold3.jpg?resize=1200,600",
-      "tags": [],
-      "type": "news"
-    },
-    {
       "id": "bb5bbcbf",
       "title": "Harness Adapters for All, Now!",
       "title_ko": "",
@@ -141,32 +167,6 @@
       "desc": "",
       "desc_ko": "",
       "thumb": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
-      "tags": [],
-      "type": "news"
-    },
-    {
-      "id": "5bd2716a",
-      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
-      "title_ko": "",
-      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
-      "source": "MIT Tech Review",
-      "date": "Fri, 04 Dec 2026 13:10:00 +0000",
-      "desc": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest",
-      "desc_ko": "",
-      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/Redwires-SabreSat.jpg?resize=1200,600",
-      "tags": [],
-      "type": "news"
-    },
-    {
-      "id": "f4c0202f",
-      "title": "Here’s how AI is hijacking the drug industry from the inside",
-      "title_ko": "",
-      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-      "source": "MIT Tech Review",
-      "date": "Fri, 04 Dec 2026 10:00:00 +0000",
-      "desc": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab ",
-      "desc_ko": "",
-      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg?resize=1200,600",
       "tags": [],
       "type": "news"
     },
