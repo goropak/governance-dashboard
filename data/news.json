@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T17:50:31.751761+00:00",
+  "updated": "2026-12-08T05:53:31.446156+00:00",
   "items": [
     {
       "id": "919da8b0",
@@ -80,6 +80,19 @@
       "type": "news"
     },
     {
+      "id": "2c0989a3",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "title_ko": "",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source": "MIT Tech Review",
+      "date": "Mon, 07 Dec 2026 18:28:21 +0000",
+      "desc": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information ",
+      "desc_ko": "",
+      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/communicators3.jpg?resize=1200,600",
+      "tags": [],
+      "type": "news"
+    },
+    {
       "id": "ed33ec44",
       "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
       "title_ko": "",
@@ -154,19 +167,6 @@
       "desc": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab ",
       "desc_ko": "",
       "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg?resize=1200,600",
-      "tags": [],
-      "type": "news"
-    },
-    {
-      "id": "bce34ad7",
-      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
-      "title_ko": "",
-      "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
-      "source": "MIT Tech Review",
-      "date": "Fri, 04 Dec 2026 10:00:00 +0000",
-      "desc": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remai",
-      "desc_ko": "",
-      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/Redwires-SabreSat.jpg?resize=1200,600",
       "tags": [],
       "type": "news"
     },
