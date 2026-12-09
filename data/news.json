@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T17:24:47.207102+00:00",
+  "updated": "2026-12-09T03:00:44.012456+00:00",
   "items": [
     {
       "id": "919da8b0",
@@ -11,6 +11,32 @@
       "desc": "<!-- twitter -->\n\n\n\n\n\n\n\n\n\n\n\n\n<p>Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What mak",
       "desc_ko": "",
       "thumb": "https://bair.berkeley.edu/static/blog/peel/card.jpg",
+      "tags": [],
+      "type": "news"
+    },
+    {
+      "id": "8d5e0033",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "title_ko": "",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "source": "Hugging Face",
+      "date": "Tue, 08 Dec 2026 20:06:21 GMT",
+      "desc": "",
+      "desc_ko": "",
+      "thumb": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/UVYoZDibbfOsHTn8i1wGv.png",
+      "tags": [],
+      "type": "news"
+    },
+    {
+      "id": "8b89cad0",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "title_ko": "",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "source": "MIT Tech Review",
+      "date": "Tue, 08 Dec 2026 17:00:00 +0000",
+      "desc": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, ",
+      "desc_ko": "",
+      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/vega_neural-map.png?resize=1200,600",
       "tags": [],
       "type": "news"
     },
@@ -67,19 +93,6 @@
       "type": "news"
     },
     {
-      "id": "d88b6940",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "title_ko": "",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "source": "Hugging Face",
-      "date": "Thu, 03 Dec 2026 15:55:32 GMT",
-      "desc": "",
-      "desc_ko": "",
-      "thumb": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
-      "tags": [],
-      "type": "news"
-    },
-    {
       "id": "385c1336",
       "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
       "title_ko": "",
@@ -128,19 +141,6 @@
       "desc": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information ",
       "desc_ko": "",
       "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/communicators3.jpg?resize=1200,600",
-      "tags": [],
-      "type": "news"
-    },
-    {
-      "id": "ed33ec44",
-      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-      "title_ko": "",
-      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
-      "source": "MIT Tech Review",
-      "date": "Mon, 07 Dec 2026 13:10:00 +0000",
-      "desc": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. OpenAI’s chief scientist: “We must establish a sto",
-      "desc_ko": "",
-      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/perplexity-threshold3.jpg?resize=1200,600",
       "tags": [],
       "type": "news"
     },
