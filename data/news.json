@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T19:38:02.305137+00:00",
+  "updated": "2026-12-10T11:58:39.500392+00:00",
   "items": [
     {
       "id": "b1716f12",
@@ -119,28 +119,28 @@
       "type": "news"
     },
     {
-      "id": "cd2ee66c",
-      "title": "Energy Systems for the Future",
+      "id": "1385b8c1",
+      "title": "The EV transition is coming. What happens to gas stations?",
       "title_ko": "",
-      "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
+      "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
       "source": "MIT Tech Review",
-      "date": "Tue, 08 Dec 2026 15:54:39 +0000",
-      "desc": "",
+      "date": "Thu, 10 Dec 2026 11:00:00 +0000",
+      "desc": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly ",
       "desc_ko": "",
-      "thumb": "",
+      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AdobeStock_123354546.jpg?resize=1200,600",
       "tags": [],
       "type": "news"
     },
     {
-      "id": "9a0752ca",
-      "title": "Post-quantum SSH on the Hub",
+      "id": "97b2d5c6",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
       "title_ko": "",
-      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
       "source": "Hugging Face",
-      "date": "Tue, 08 Dec 2026 00:00:00 GMT",
+      "date": "Thu, 10 Dec 2026 09:18:08 GMT",
       "desc": "",
       "desc_ko": "",
-      "thumb": "https://huggingface.co/blog/assets/ssh-post-quantum/thumbnail.png",
+      "thumb": "https://cdn-uploads.huggingface.co/production/uploads/6468b319b2321e47d3267049/UlkIoHF8utiV_2uPcieKD.gif",
       "tags": [],
       "type": "news"
     },
