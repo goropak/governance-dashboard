@@ -1,32 +1,6 @@
 {
-  "updated": "2026-12-10T11:58:39.500392+00:00",
+  "updated": "2026-12-11T05:17:53.728662+00:00",
   "items": [
-    {
-      "id": "b1716f12",
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "title_ko": "",
-      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "source": "Hugging Face",
-      "date": "Wed, 09 Dec 2026 19:14:53 GMT",
-      "desc": "",
-      "desc_ko": "",
-      "thumb": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/xwsPBv6EmWbRSZIAiZMyB.png",
-      "tags": [],
-      "type": "news"
-    },
-    {
-      "id": "823a1f35",
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "title_ko": "",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "source": "Hugging Face",
-      "date": "Wed, 09 Dec 2026 17:04:49 GMT",
-      "desc": "",
-      "desc_ko": "",
-      "thumb": "https://cdn-uploads.huggingface.co/production/uploads/649d9ad1500fd8d51a675a93/bU3HqSuURgkn_11rg9haM.png",
-      "tags": [],
-      "type": "news"
-    },
     {
       "id": "8bffa89b",
       "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
@@ -54,32 +28,6 @@
       "type": "news"
     },
     {
-      "id": "d59558e8",
-      "title": "The Download: AI maps the world, and reverse game theory",
-      "title_ko": "",
-      "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
-      "source": "MIT Tech Review",
-      "date": "Wed, 09 Dec 2026 13:10:00 +0000",
-      "desc": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The creator of Pokémon Go has built an AI model th",
-      "desc_ko": "",
-      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/vega_neural-map.png?resize=1200,600",
-      "tags": [],
-      "type": "news"
-    },
-    {
-      "id": "0c444d27",
-      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "title_ko": "",
-      "url": "https://huggingface.co/blog/recall-eval",
-      "source": "Hugging Face",
-      "date": "Wed, 09 Dec 2026 00:00:00 GMT",
-      "desc": "",
-      "desc_ko": "",
-      "thumb": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg",
-      "tags": [],
-      "type": "news"
-    },
-    {
       "id": "919da8b0",
       "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
       "title_ko": "",
@@ -93,28 +41,41 @@
       "type": "news"
     },
     {
-      "id": "8d5e0033",
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "id": "6def0ecf",
+      "title": "The Open Data Behind Nemotron Models",
       "title_ko": "",
-      "url": "https://huggingface.co/blog/allenai/specter3",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
       "source": "Hugging Face",
-      "date": "Tue, 08 Dec 2026 20:06:21 GMT",
+      "date": "Thu, 10 Dec 2026 19:15:09 GMT",
       "desc": "",
       "desc_ko": "",
-      "thumb": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/UVYoZDibbfOsHTn8i1wGv.png",
+      "thumb": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png",
       "tags": [],
       "type": "news"
     },
     {
-      "id": "8b89cad0",
-      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "id": "705a57f9",
+      "title": "Training the next Olmo with Google Cloud TPUs",
       "title_ko": "",
-      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-      "source": "MIT Tech Review",
-      "date": "Tue, 08 Dec 2026 17:00:00 +0000",
-      "desc": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, ",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "Hugging Face",
+      "date": "Thu, 10 Dec 2026 15:05:52 GMT",
+      "desc": "",
       "desc_ko": "",
-      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/vega_neural-map.png?resize=1200,600",
+      "thumb": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Wk_3rI123oP2lzt2RJjVt.png",
+      "tags": [],
+      "type": "news"
+    },
+    {
+      "id": "98d7fe7a",
+      "title": "The Download: An AI doomsday forecast and the end of gas stations",
+      "title_ko": "",
+      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+      "source": "MIT Tech Review",
+      "date": "Thu, 10 Dec 2026 13:10:00 +0000",
+      "desc": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. A landmark report forecast AI doom by 2030. We che",
+      "desc_ko": "",
+      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/predictions1b.jpg?resize=1200,600",
       "tags": [],
       "type": "news"
     },
@@ -132,6 +93,19 @@
       "type": "news"
     },
     {
+      "id": "0f5a079c",
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "title_ko": "",
+      "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "source": "MIT Tech Review",
+      "date": "Thu, 10 Dec 2026 10:00:00 +0000",
+      "desc": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executiv",
+      "desc_ko": "",
+      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2024/01/MIT-TR-Roundtables_12.7-Thumbnail-With-border-2.png?resize=1200,600",
+      "tags": [],
+      "type": "news"
+    },
+    {
       "id": "97b2d5c6",
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
       "title_ko": "",
@@ -141,6 +115,32 @@
       "desc": "",
       "desc_ko": "",
       "thumb": "https://cdn-uploads.huggingface.co/production/uploads/6468b319b2321e47d3267049/UlkIoHF8utiV_2uPcieKD.gif",
+      "tags": [],
+      "type": "news"
+    },
+    {
+      "id": "5274b539",
+      "title": "Phonon TTS now speaks 15 languages",
+      "title_ko": "",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "source": "Hugging Face",
+      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
+      "desc": "",
+      "desc_ko": "",
+      "thumb": "https://huggingface.co/blog/assets/phonon-15-languages/thumbnail.png",
+      "tags": [],
+      "type": "news"
+    },
+    {
+      "id": "d4262722",
+      "title": "Accelerating Color’s beta development with open models",
+      "title_ko": "",
+      "url": "https://huggingface.co/blog/color-speech",
+      "source": "Hugging Face",
+      "date": "Thu, 10 Dec 2026 00:00:00 GMT",
+      "desc": "",
+      "desc_ko": "",
+      "thumb": "https://huggingface.co/blog/assets/color-speech/thumbnail.png",
       "tags": [],
       "type": "news"
     },
