@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-15T17:32:41.055288+00:00",
+  "updated": "2026-12-16T08:14:27.745701+00:00",
   "items": [
+    {
+      "id": "ef464003",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "title_ko": "",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source": "Hugging Face",
+      "date": "Tue, 15 Dec 2026 18:00:53 GMT",
+      "desc": "",
+      "desc_ko": "",
+      "thumb": "https://cdn-uploads.huggingface.co/production/uploads/6a3a5406ee74945e9f5fa547/u9vCeCzVpPfYz-xp9lgbe.png",
+      "tags": [],
+      "type": "news"
+    },
     {
       "id": "f2cc550c",
       "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
@@ -167,19 +180,6 @@
       "desc": "<div class=\"rv-figure l-page\" id=\"figure-1\">\n  <div class=\"rv-caption\">\n    <p><strong>Figure 1. A neuron-level scaling law.</strong> We study how neuron populations scale using Rosetta Neurons (<a hr",
       "desc_ko": "",
       "thumb": "https://bair.berkeley.edu/static/blog/rosetta-neuron-scaling/og-image.png",
-      "tags": [],
-      "type": "news"
-    },
-    {
-      "id": "2e762281",
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "title_ko": "",
-      "url": "https://huggingface.co/blog/training-swarms-part-2",
-      "source": "Hugging Face",
-      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
-      "desc": "",
-      "desc_ko": "",
-      "thumb": "https://huggingface.co/blog/assets/training-swarms-part-2/thumbnail.png",
       "tags": [],
       "type": "news"
     },
