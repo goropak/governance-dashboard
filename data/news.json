@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T03:51:19.293048+00:00",
+  "updated": "2026-12-17T12:02:55.443727+00:00",
   "items": [
     {
       "id": "a82216f2",
@@ -41,19 +41,6 @@
       "type": "news"
     },
     {
-      "id": "331df55f",
-      "title": "Making data security an advantage in the AI era",
-      "title_ko": "",
-      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "source": "MIT Tech Review",
-      "date": "Wed, 16 Dec 2026 13:00:00 +0000",
-      "desc": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI",
-      "desc_ko": "",
-      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Capital-One-Software-social-card-1-v2.png?resize=1200,600",
-      "tags": [],
-      "type": "news"
-    },
-    {
       "id": "0dc695fb",
       "title": "Hugging Face Memo Series",
       "title_ko": "",
@@ -63,19 +50,6 @@
       "desc": "",
       "desc_ko": "",
       "thumb": "https://cdn-uploads.huggingface.co/production/uploads/69e4f82040d9346df5107200/n5Q0fFQLJjq-wA6Sfpd6g.png",
-      "tags": [],
-      "type": "news"
-    },
-    {
-      "id": "de27f570",
-      "title": "Introducing AI @ Work",
-      "title_ko": "",
-      "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
-      "source": "MIT Tech Review",
-      "date": "Wed, 16 Dec 2026 10:00:00 +0000",
-      "desc": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug int",
-      "desc_ko": "",
-      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/MITTR-AI-at-Work-Social-Thumbnail-Soft-Mesh-Landscape-1920x1080-Square.png?resize=1200,600",
       "tags": [],
       "type": "news"
     },
@@ -128,6 +102,32 @@
       "desc": "",
       "desc_ko": "",
       "thumb": "https://cdn-uploads.huggingface.co/production/uploads/6b19bd9b9cdf7926bd6b22ab/WKT9yxLwroriz9-1ZiCtM.gif",
+      "tags": [],
+      "type": "news"
+    },
+    {
+      "id": "f1164db3",
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "title_ko": "",
+      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "source": "MIT Tech Review",
+      "date": "Thu, 17 Dec 2026 11:00:00 +0000",
+      "desc": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysp",
+      "desc_ko": "",
+      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rare-earth-china.jpg?resize=1200,600",
+      "tags": [],
+      "type": "news"
+    },
+    {
+      "id": "f72073fb",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "title_ko": "",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source": "MIT Tech Review",
+      "date": "Thu, 17 Dec 2026 09:40:09 +0000",
+      "desc": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At ",
+      "desc_ko": "",
+      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600",
       "tags": [],
       "type": "news"
     },
