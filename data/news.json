@@ -1,32 +1,6 @@
 {
-  "updated": "2026-12-18T03:07:06.641915+00:00",
+  "updated": "2026-12-18T11:44:58.392623+00:00",
   "items": [
-    {
-      "id": "a82216f2",
-      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-      "title_ko": "",
-      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-      "source": "MIT Tech Review",
-      "date": "Wed, 16 Dec 2026 14:10:00 +0000",
-      "desc": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confir",
-      "desc_ko": "",
-      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/bot-traffic1a.jpg?resize=1200,600",
-      "tags": [],
-      "type": "news"
-    },
-    {
-      "id": "757955c2",
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "title_ko": "",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "source": "Hugging Face",
-      "date": "Thu, 17 Dec 2026 22:51:03 GMT",
-      "desc": "",
-      "desc_ko": "",
-      "thumb": "https://cdn-uploads.huggingface.co/production/uploads/6675fe702b487c2e01abd27d/noq1nh9ezP-i4qwnpkt2u.png",
-      "tags": [],
-      "type": "news"
-    },
     {
       "id": "ee648e07",
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
@@ -89,19 +63,6 @@
       "desc": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysp",
       "desc_ko": "",
       "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rare-earth-china.jpg?resize=1200,600",
-      "tags": [],
-      "type": "news"
-    },
-    {
-      "id": "f72073fb",
-      "title": "These 10 charts show what changed in AI in 2026",
-      "title_ko": "",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "source": "MIT Tech Review",
-      "date": "Thu, 17 Dec 2026 09:40:09 +0000",
-      "desc": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At ",
-      "desc_ko": "",
-      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600",
       "tags": [],
       "type": "news"
     },
@@ -180,6 +141,45 @@
       "desc": "<div class=\"rv-figure l-page\" id=\"figure-1\">\n  <div class=\"rv-caption\">\n    <p><strong>Figure 1. A neuron-level scaling law.</strong> We study how neuron populations scale using Rosetta Neurons (<a hr",
       "desc_ko": "",
       "thumb": "https://bair.berkeley.edu/static/blog/rosetta-neuron-scaling/og-image.png",
+      "tags": [],
+      "type": "news"
+    },
+    {
+      "id": "b30a1dcf",
+      "title": "Why people aren’t always onboard with longevity research",
+      "title_ko": "",
+      "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+      "source": "MIT Tech Review",
+      "date": "Fri, 18 Dec 2026 10:00:00 +0000",
+      "desc": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physi",
+      "desc_ko": "",
+      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_CheckUp.jpg?resize=1200,600",
+      "tags": [],
+      "type": "news"
+    },
+    {
+      "id": "e6e77985",
+      "title": "The shocking methane math of the data center boom",
+      "title_ko": "",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "source": "MIT Tech Review",
+      "date": "Fri, 18 Dec 2026 10:00:00 +0000",
+      "desc": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers",
+      "desc_ko": "",
+      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/h_16495910.jpg?resize=1200,600",
+      "tags": [],
+      "type": "news"
+    },
+    {
+      "id": "ebca92d3",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "title_ko": "",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face",
+      "date": "Fri, 18 Dec 2026 05:00:13 GMT",
+      "desc": "",
+      "desc_ko": "",
+      "thumb": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg",
       "tags": [],
       "type": "news"
     },
