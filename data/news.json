@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T11:44:58.392623+00:00",
+  "updated": "2026-12-18T17:04:00.832228+00:00",
   "items": [
     {
       "id": "ee648e07",
@@ -54,19 +54,6 @@
       "type": "news"
     },
     {
-      "id": "f1164db3",
-      "title": "Why is the world so worried about China’s control of rare earths?",
-      "title_ko": "",
-      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-      "source": "MIT Tech Review",
-      "date": "Thu, 17 Dec 2026 11:00:00 +0000",
-      "desc": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysp",
-      "desc_ko": "",
-      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rare-earth-china.jpg?resize=1200,600",
-      "tags": [],
-      "type": "news"
-    },
-    {
       "id": "02f8206e",
       "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
       "title_ko": "",
@@ -76,19 +63,6 @@
       "desc": "",
       "desc_ko": "",
       "thumb": "https://huggingface.co/blog/assets/mapping-evaluation-ecosystem/thumbnail.png",
-      "tags": [],
-      "type": "news"
-    },
-    {
-      "id": "13bea05a",
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "title_ko": "",
-      "url": "https://huggingface.co/blog/smolswarm",
-      "source": "Hugging Face",
-      "date": "Thu, 17 Dec 2026 00:00:00 GMT",
-      "desc": "",
-      "desc_ko": "",
-      "thumb": "https://huggingface.co/blog/assets/smolswarm/thumbnail.png",
       "tags": [],
       "type": "news"
     },
@@ -145,6 +119,19 @@
       "type": "news"
     },
     {
+      "id": "746b6662",
+      "title": "The Download: Changing Hollywood’s longevity narrative",
+      "title_ko": "",
+      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "source": "MIT Tech Review",
+      "date": "Fri, 18 Dec 2026 13:10:00 +0000",
+      "desc": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One co",
+      "desc_ko": "",
+      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_LongevityHollywood.jpg?resize=1200,600",
+      "tags": [],
+      "type": "news"
+    },
+    {
       "id": "b30a1dcf",
       "title": "Why people aren’t always onboard with longevity research",
       "title_ko": "",
@@ -164,7 +151,7 @@
       "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
       "source": "MIT Tech Review",
       "date": "Fri, 18 Dec 2026 10:00:00 +0000",
-      "desc": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers",
+      "desc": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Develo",
       "desc_ko": "",
       "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/h_16495910.jpg?resize=1200,600",
       "tags": [],
@@ -180,6 +167,19 @@
       "desc": "",
       "desc_ko": "",
       "thumb": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg",
+      "tags": [],
+      "type": "news"
+    },
+    {
+      "id": "bd02d047",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "title_ko": "",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face",
+      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "desc": "",
+      "desc_ko": "",
+      "thumb": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png",
       "tags": [],
       "type": "news"
     },
