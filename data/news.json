@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T13:47:05.364293+00:00",
+  "updated": "2026-12-21T23:54:09.360450+00:00",
   "items": [
     {
       "id": "ee648e07",
@@ -28,19 +28,6 @@
       "type": "news"
     },
     {
-      "id": "02f8206e",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "title_ko": "",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "source": "Hugging Face",
-      "date": "Thu, 17 Dec 2026 00:00:00 GMT",
-      "desc": "",
-      "desc_ko": "",
-      "thumb": "https://huggingface.co/blog/assets/mapping-evaluation-ecosystem/thumbnail.png",
-      "tags": [],
-      "type": "news"
-    },
-    {
       "id": "82841fa6",
       "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
       "title_ko": "",
@@ -54,15 +41,54 @@
       "type": "news"
     },
     {
-      "id": "28e6f6ca",
-      "title": "Fantastic ML Discoveries and Where to Find Them",
+      "id": "7b0d0098",
+      "title": "Why biologists sense an AI reckoning ahead",
       "title_ko": "",
-      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
-      "source": "BAIR",
-      "date": "Sat, 05 Dec 2026 01:00:00 -0800",
-      "desc": "<p>Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine le",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "source": "MIT Tech Review",
+      "date": "Mon, 21 Dec 2026 19:26:41 +0000",
+      "desc": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientifi",
       "desc_ko": "",
-      "thumb": "https://bair.berkeley.edu/static/blog/fantasticml/social-card.jpg",
+      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/asterisk-slide2.jpg?resize=1200,600",
+      "tags": [],
+      "type": "news"
+    },
+    {
+      "id": "7d88de92",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "title_ko": "",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "Hugging Face",
+      "date": "Mon, 21 Dec 2026 18:12:39 GMT",
+      "desc": "",
+      "desc_ko": "",
+      "thumb": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif",
+      "tags": [],
+      "type": "news"
+    },
+    {
+      "id": "0c400399",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "title_ko": "",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face",
+      "date": "Mon, 21 Dec 2026 17:08:49 GMT",
+      "desc": "",
+      "desc_ko": "",
+      "thumb": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png",
+      "tags": [],
+      "type": "news"
+    },
+    {
+      "id": "e52158aa",
+      "title": "Hardening Neural Networks for Space",
+      "title_ko": "",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "source": "BAIR",
+      "date": "Mon, 21 Dec 2026 13:30:00 -0800",
+      "desc": "<p>With recent <a href=\"https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex\">excitement</a> on deploying new computing platforms to ",
+      "desc_ko": "",
+      "thumb": "https://bair.berkeley.edu/static/blog/hardening-intelligence/card.jpg",
       "tags": [],
       "type": "news"
     },
@@ -80,13 +106,26 @@
       "type": "news"
     },
     {
+      "id": "d39c59e5",
+      "title": "Learning Continually from Inference Compute",
+      "title_ko": "",
+      "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+      "source": "BAIR",
+      "date": "Mon, 21 Dec 2026 12:54:00 -0800",
+      "desc": "<div class=\"population-serving\">\n<figure class=\"fig single wide\" id=\"fig-population-serving\">\n<div class=\"panels\">\n<div class=\"panel\"><img alt=\"Population serving. Today: the same model, theta with a ",
+      "desc_ko": "",
+      "thumb": "https://bair.berkeley.edu/static/blog/population-serving/card.png",
+      "tags": [],
+      "type": "news"
+    },
+    {
       "id": "3077fc10",
       "title": "The six worst technologies of 2026",
       "title_ko": "",
       "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
       "source": "MIT Tech Review",
       "date": "Mon, 21 Dec 2026 10:00:00 +0000",
-      "desc": "Hello, and welcome to MIT Technologies Review’s list of the top technological mistakes, menaces, and misfires of 2026.&#160; The point of our annual “worst” list is to entertain, to inform, and, of co",
+      "desc": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list is to entertain, to inform, and, of course, t",
       "desc_ko": "",
       "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/TECH-FAILS_DEF.jpg?resize=1200,600",
       "tags": [],
@@ -145,32 +184,6 @@
       "type": "news"
     },
     {
-      "id": "e6e77985",
-      "title": "The shocking methane math of the data center boom",
-      "title_ko": "",
-      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-      "source": "MIT Tech Review",
-      "date": "Fri, 18 Dec 2026 10:00:00 +0000",
-      "desc": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Develo",
-      "desc_ko": "",
-      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/h_16495910.jpg?resize=1200,600",
-      "tags": [],
-      "type": "news"
-    },
-    {
-      "id": "ebca92d3",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "title_ko": "",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "source": "Hugging Face",
-      "date": "Fri, 18 Dec 2026 05:00:13 GMT",
-      "desc": "",
-      "desc_ko": "",
-      "thumb": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg",
-      "tags": [],
-      "type": "news"
-    },
-    {
       "id": "bd02d047",
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "title_ko": "",
@@ -180,19 +193,6 @@
       "desc": "",
       "desc_ko": "",
       "thumb": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png",
-      "tags": [],
-      "type": "news"
-    },
-    {
-      "id": "f3230ef9",
-      "title": "BAIR at NeurIPS 2026",
-      "title_ko": "",
-      "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
-      "source": "BAIR",
-      "date": "Fri, 04 Dec 2026 01:00:00 -0800",
-      "desc": "<!-- twitter -->\n\n\n\n\n<!-- PRODUCTION: <meta name=\"twitter:image\" content=\"https://bair.berkeley.edu/static/blog/bair-at-neurips-2026/cover.jpg\"> -->\n\n\n\n\n\n\n\n\n<p style=\"text-align: center;\"><img alt=\"Th",
-      "desc_ko": "",
-      "thumb": "https://bair.berkeley.edu/static/blog/bair-at-neurips-2026/cover.jpg",
       "tags": [],
       "type": "news"
     }
