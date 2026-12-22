@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-22T13:09:17.613556+00:00",
+  "updated": "2026-12-22T22:37:11.998966+00:00",
   "items": [
+    {
+      "id": "af24c033",
+      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+      "title_ko": "",
+      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+      "source": "MIT Tech Review",
+      "date": "Tue, 22 Dec 2026 13:10:00 +0000",
+      "desc": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The six worst technologies of 2026 It’s time for M",
+      "desc_ko": "",
+      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/TECH-FAILS_DEF.jpg?resize=1200,600",
+      "tags": [],
+      "type": "news"
+    },
     {
       "id": "bee65440",
       "title": "AI in science: 5 existential questions, answered",
@@ -10,7 +23,7 @@
       "date": "Tue, 22 Dec 2026 10:00:00 +0000",
       "desc": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with ",
       "desc_ko": "",
-      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AI-2-_Full-1a.jpg?resize=1200,600",
+      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AI-2-_Spot-2a-thumb.jpg?resize=1200,600",
       "tags": [],
       "type": "news"
     },
@@ -141,19 +154,6 @@
       "desc": "<div class=\"population-serving\">\n<figure class=\"fig single wide\" id=\"fig-population-serving\">\n<div class=\"panels\">\n<div class=\"panel\"><img alt=\"Population serving. Today: the same model, theta with a ",
       "desc_ko": "",
       "thumb": "https://bair.berkeley.edu/static/blog/population-serving/card.png",
-      "tags": [],
-      "type": "news"
-    },
-    {
-      "id": "3077fc10",
-      "title": "The six worst technologies of 2026",
-      "title_ko": "",
-      "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
-      "source": "MIT Tech Review",
-      "date": "Mon, 21 Dec 2026 10:00:00 +0000",
-      "desc": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list is to entertain, to inform, and, of course, t",
-      "desc_ko": "",
-      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/TECH-FAILS_DEF.jpg?resize=1200,600",
       "tags": [],
       "type": "news"
     },
