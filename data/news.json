@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-23T03:58:03.617510+00:00",
+  "updated": "2026-12-23T12:51:38.425298+00:00",
   "items": [
+    {
+      "id": "76fdafa8",
+      "title": "This astrophysicist’s techniques could reveal the very first stars",
+      "title_ko": "",
+      "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+      "source": "MIT Tech Review",
+      "date": "Wed, 23 Dec 2026 10:00:00 +0000",
+      "desc": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from hi",
+      "desc_ko": "",
+      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/DS_C1A8169_Final-thumb.jpg?resize=1200,600",
+      "tags": [],
+      "type": "news"
+    },
     {
       "id": "af24c033",
       "title": "The Download: The year’s worst tech and biology’s AI reckoning",
@@ -128,19 +141,6 @@
       "desc": "<p>With recent <a href=\"https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex\">excitement</a> on deploying new computing platforms to ",
       "desc_ko": "",
       "thumb": "https://bair.berkeley.edu/static/blog/hardening-intelligence/card.jpg",
-      "tags": [],
-      "type": "news"
-    },
-    {
-      "id": "9fc08736",
-      "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
-      "title_ko": "",
-      "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
-      "source": "MIT Tech Review",
-      "date": "Mon, 21 Dec 2026 13:10:00 +0000",
-      "desc": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The shocking methane math of the data center boom ",
-      "desc_ko": "",
-      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/h_16495910.jpg?resize=1200,600",
       "tags": [],
       "type": "news"
     },
