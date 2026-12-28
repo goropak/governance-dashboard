@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T03:50:36.835960+00:00",
+  "updated": "2026-12-28T15:03:06.291707+00:00",
   "items": [
     {
       "id": "9cd15b36",
@@ -11,32 +11,6 @@
       "desc": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?&#160; That’s the promise of some sustainable aviation fuels, or S",
       "desc_ko": "",
       "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-618853990.jpg?resize=1200,600",
-      "tags": [],
-      "type": "news"
-    },
-    {
-      "id": "76c7210e",
-      "title": "See the data behind our investigation of deaths at the border",
-      "title_ko": "",
-      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "source": "MIT Tech Review",
-      "date": "Wed, 23 Dec 2026 17:00:00 +0000",
-      "desc": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review",
-      "desc_ko": "",
-      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AP22270725694999.jpg?resize=1200,600",
-      "tags": [],
-      "type": "news"
-    },
-    {
-      "id": "1a35c620",
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "title_ko": "",
-      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "source": "MIT Tech Review",
-      "date": "Wed, 23 Dec 2026 17:00:00 +0000",
-      "desc": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramír",
-      "desc_ko": "",
-      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/9-15-26_Border_170.jpg?resize=1200,600",
       "tags": [],
       "type": "news"
     },
@@ -89,6 +63,32 @@
       "desc": "<!-- twitter -->\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<div class=\"fdfo-pair\">\n<div class=\"fdfo-frame\"><img alt=\"Before training: Cat floating inside the international space station\" src=\"https://bair.berkeley.edu/static/blo",
       "desc_ko": "",
       "thumb": "https://bair.berkeley.edu/static/blog/fdfo/card.jpg",
+      "tags": [],
+      "type": "news"
+    },
+    {
+      "id": "138f3850",
+      "title": "This invisible light could make indoor air safer",
+      "title_ko": "",
+      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "source": "MIT Tech Review",
+      "date": "Mon, 28 Dec 2026 10:00:00 +0000",
+      "desc": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might",
+      "desc_ko": "",
+      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/jinhwajang_f1.jpg?resize=1200,600",
+      "tags": [],
+      "type": "news"
+    },
+    {
+      "id": "8f1a8114",
+      "title": "What’s next in space for 2027",
+      "title_ko": "",
+      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "source": "MIT Tech Review",
+      "date": "Mon, 28 Dec 2026 10:00:00 +0000",
+      "desc": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a m",
+      "desc_ko": "",
+      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/Artemis_III_SLS_Core_Stage_Integration_KSC-20261026-PH-FMX01_0024.jpg?resize=1200,600",
       "tags": [],
       "type": "news"
     },
