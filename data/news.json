@@ -1,6 +1,45 @@
 {
-  "updated": "2026-12-30T04:03:56.887151+00:00",
+  "updated": "2026-12-30T13:22:03.588015+00:00",
   "items": [
+    {
+      "id": "ecd9c542",
+      "title": "Job titles of the future: Neural implant trainer",
+      "title_ko": "",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "source": "MIT Tech Review",
+      "date": "Wed, 30 Dec 2026 10:00:00 +0000",
+      "desc": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosi",
+      "desc_ko": "",
+      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/JOVANAMugosa-jf27.jpg?resize=1200,600",
+      "tags": [],
+      "type": "news"
+    },
+    {
+      "id": "c3c9ba82",
+      "title": "Here are the climate highs and lows of 2026",
+      "title_ko": "",
+      "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+      "source": "MIT Tech Review",
+      "date": "Wed, 30 Dec 2026 10:00:00 +0000",
+      "desc": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy pro",
+      "desc_ko": "",
+      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-97399039.jpg?resize=1200,600",
+      "tags": [],
+      "type": "news"
+    },
+    {
+      "id": "94b48976",
+      "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+      "title_ko": "",
+      "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+      "source": "MIT Tech Review",
+      "date": "Wed, 30 Dec 2026 10:00:00 +0000",
+      "desc": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. J",
+      "desc_ko": "",
+      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/MIT-TR-Roundtables_JanFeb27-Thumbnail-Illustrations-3-Landscape-v2.gif?resize=1200,600",
+      "tags": [],
+      "type": "news"
+    },
     {
       "id": "7b3d4ee0",
       "title": "How will we know when we’ve found life beyond Earth?",
@@ -63,32 +102,6 @@
       "desc": "<!-- twitter -->\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<div class=\"fdfo-pair\">\n<div class=\"fdfo-frame\"><img alt=\"Before training: Cat floating inside the international space station\" src=\"https://bair.berkeley.edu/static/blo",
       "desc_ko": "",
       "thumb": "https://bair.berkeley.edu/static/blog/fdfo/card.jpg",
-      "tags": [],
-      "type": "news"
-    },
-    {
-      "id": "138f3850",
-      "title": "This invisible light could make indoor air safer",
-      "title_ko": "",
-      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
-      "source": "MIT Tech Review",
-      "date": "Mon, 28 Dec 2026 10:00:00 +0000",
-      "desc": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might",
-      "desc_ko": "",
-      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/jinhwajang_f1.jpg?resize=1200,600",
-      "tags": [],
-      "type": "news"
-    },
-    {
-      "id": "8f1a8114",
-      "title": "What’s next in space for 2027",
-      "title_ko": "",
-      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
-      "source": "MIT Tech Review",
-      "date": "Mon, 28 Dec 2026 10:00:00 +0000",
-      "desc": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a m",
-      "desc_ko": "",
-      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/Artemis_III_SLS_Core_Stage_Integration_KSC-20261026-PH-FMX01_0024.jpg?resize=1200,600",
       "tags": [],
       "type": "news"
     },
@@ -167,19 +180,6 @@
       "desc": "<div class=\"rv-figure l-page\" id=\"figure-1\">\n  <div class=\"rv-caption\">\n    <p><strong>Figure 1. A neuron-level scaling law.</strong> We study how neuron populations scale using Rosetta Neurons (<a hr",
       "desc_ko": "",
       "thumb": "https://bair.berkeley.edu/static/blog/rosetta-neuron-scaling/og-image.png",
-      "tags": [],
-      "type": "news"
-    },
-    {
-      "id": "e0849493",
-      "title": "Tiny trackers are unlocking the lives of insects",
-      "title_ko": "",
-      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-      "source": "MIT Tech Review",
-      "date": "Fri, 25 Dec 2026 10:00:00 +0000",
-      "desc": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, an",
-      "desc_ko": "",
-      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/usfws-tagged-black-and-gold-bumble-bee-participates-behavioral-study-thumb.jpg?resize=1200,600",
       "tags": [],
       "type": "news"
     },
