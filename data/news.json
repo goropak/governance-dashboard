@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T13:38:59.238465+00:00",
+  "updated": "2026-12-31T22:56:16.057398+00:00",
   "items": [
     {
       "id": "ecd9c542",
@@ -41,6 +41,19 @@
       "type": "news"
     },
     {
+      "id": "51f12850",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "title_ko": "",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face",
+      "date": "Wed, 30 Dec 2026 00:00:00 GMT",
+      "desc": "",
+      "desc_ko": "",
+      "thumb": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
+      "tags": [],
+      "type": "news"
+    },
+    {
       "id": "7b3d4ee0",
       "title": "How will we know when we’ve found life beyond Earth?",
       "title_ko": "",
@@ -76,19 +89,6 @@
       "desc": "",
       "desc_ko": "",
       "thumb": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/u2YP8FnS0RgYVvNUfoFPG.png",
-      "tags": [],
-      "type": "news"
-    },
-    {
-      "id": "5482f6c5",
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "title_ko": "",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "source": "Hugging Face",
-      "date": "Thu, 17 Dec 2026 17:52:43 GMT",
-      "desc": "",
-      "desc_ko": "",
-      "thumb": "https://cdn-uploads.huggingface.co/production/uploads/662836b742709fe826510597/NJ8ktkGyLA3eZ5bAJjnkQ.png",
       "tags": [],
       "type": "news"
     },
