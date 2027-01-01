@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T04:34:22.848832+00:00",
+  "updated": "2027-01-01T14:08:53.245300+00:00",
   "items": [
     {
       "id": "ecd9c542",
@@ -50,19 +50,6 @@
       "desc": "",
       "desc_ko": "",
       "thumb": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
-      "tags": [],
-      "type": "news"
-    },
-    {
-      "id": "7b3d4ee0",
-      "title": "How will we know when we’ve found life beyond Earth?",
-      "title_ko": "",
-      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
-      "source": "MIT Tech Review",
-      "date": "Tue, 29 Dec 2026 10:00:00 +0000",
-      "desc": "MIT Technology Review Explains:&#160;Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fift",
-      "desc_ko": "",
-      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/eso2015f.jpg?resize=1200,600",
       "tags": [],
       "type": "news"
     },
@@ -193,6 +180,19 @@
       "desc": "",
       "desc_ko": "",
       "thumb": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png",
+      "tags": [],
+      "type": "news"
+    },
+    {
+      "id": "1feae2cc",
+      "title": "Until breathing feels good",
+      "title_ko": "",
+      "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+      "source": "MIT Tech Review",
+      "date": "Fri, 01 Jan 2027 10:00:00 +0000",
+      "desc": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter ",
+      "desc_ko": "",
+      "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-1238235682-thumb.jpg?resize=1200,600",
       "tags": [],
       "type": "news"
     }
