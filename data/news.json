@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T14:08:53.245300+00:00",
+  "updated": "2027-01-01T22:59:19.342209+00:00",
   "items": [
     {
       "id": "ecd9c542",
@@ -41,19 +41,6 @@
       "type": "news"
     },
     {
-      "id": "51f12850",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "title_ko": "",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "source": "Hugging Face",
-      "date": "Wed, 30 Dec 2026 00:00:00 GMT",
-      "desc": "",
-      "desc_ko": "",
-      "thumb": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
-      "tags": [],
-      "type": "news"
-    },
-    {
       "id": "729edae9",
       "title": "How Copenhagen charts a path forward for clean shipping",
       "title_ko": "",
@@ -63,6 +50,19 @@
       "desc": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scan",
       "desc_ko": "",
       "thumb": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2165504632.jpg?resize=1200,600",
+      "tags": [],
+      "type": "news"
+    },
+    {
+      "id": "51f12850",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "title_ko": "",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face",
+      "date": "Thu, 31 Dec 2026 00:00:00 GMT",
+      "desc": "",
+      "desc_ko": "",
+      "thumb": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
       "tags": [],
       "type": "news"
     },
